@@ -1,0 +1,22 @@
+/* Tüm sayfada geçerli olacak temel font ve sıfırlama ayarları */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f8f9fa; /* Hafif grimsi, gözü yormayan bir arka plan */
+  color: #333333;
+}
+
+h1, h2, h3 {
+  color: #0056b3; /* Klinik temasına uygun kurumsal bir koyu mavi */
+  margin-bottom: 20px;
+}
+
+p {
+  line-height: 1.6;
+  font-size: 16px;
+}
